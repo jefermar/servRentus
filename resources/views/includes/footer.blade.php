@@ -14,7 +14,7 @@
         <h5 class="fw-bold text-uppercase mb-3">Enlaces Rápidos</h5>
         <ul class="list-unstyled small">
           <li><a href="#" class="text-white text-decoration-none d-block mb-1">Quiénes Somos</a></li>
-          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Propiedades</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Propiedades...</a></li>
           <li><a href="#" class="text-white text-decoration-none d-block mb-1">Contacto</a></li>
           <li><a href="#" class="text-white text-decoration-none d-block">Preguntas Frecuentes</a></li>
         </ul>
